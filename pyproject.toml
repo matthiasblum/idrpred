@@ -11,6 +11,10 @@ authors = [
 requires-python = ">=3.12"
 dependencies = []
 
+[project.urls]
+Repository = "https://github.com/matthiasblum/idrpred"
+Issues = "https://github.com/matthiasblum/idrpred/issues"
+
 [project.scripts]
 idrpred = "idrpred.idrpred:main"
 
