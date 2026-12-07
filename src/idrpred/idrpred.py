@@ -65,11 +65,9 @@ def run(file: str, threads: int, **kwargs):
 
 
 def main():
-    script = os.path.relpath(__file__)
-
     description = "A consensus-based predictor of intrinsically " \
                   "disordered regions in proteins."
-    parser = ArgumentParser(prog=f"python {os.path.basename(script)}",
+    parser = ArgumentParser(prog="idrpred",
                             description=description)
     parser.add_argument("infile", nargs="?", default="-",
                         help="A file of sequences in FASTA format.")
@@ -80,7 +78,7 @@ def main():
                              "one predictor did not fail.")
     parser.add_argument("--skip-features", dest="find_features",
                         action="store_false", default=True,
-                        help="Do not indentify sequence features, "
+                        help="Do not identify sequence features, "
                              "such as domains of low complexity.")
     parser.add_argument("--format", choices=["regions", "caid"],
                         default="regions",

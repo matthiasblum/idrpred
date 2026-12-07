@@ -17,10 +17,11 @@ It reports the same disordered regions as MobiDB-lite, four to five times faster
 ## Installation
 
 ```sh
-pip install git+https://github.com/matthiasblum/idrpred
+pip install idrpred
 ```
 
-Building from source requires a C compiler.
+Pre-built wheels are available for Linux (x86_64, arm64) and macOS (arm64).
+On other platforms, `pip` builds IDRPred from source, which requires a C compiler.
 
 ### Docker
 
